@@ -1,0 +1,8 @@
+import requests
+from bs4 import BeautifulSoup
+import json
+
+# Instructions:
+# 1. Fetch the chart page.
+# 2. Extract assignment ID and date-value pairs.
+# 3. Submit JSON via GitHub permalink.
